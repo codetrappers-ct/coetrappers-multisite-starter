@@ -1,12 +1,12 @@
-# Coetrappers Multisite Starter
+# Codetrappers Multisite Starter
 
-`coetrappers-multisite-starter` is a wordpress multisite starter for the Coetrappers project set.
+`codetrappers-multisite-starter` is a wordpress multisite starter for the Codetrappers project set.
 Starter docs and config for WordPress multisite projects.
 The codebase is scaffolded to be a clean starting point, not a complete production feature.
 
 ## Project Summary
 
-- Slug: `coetrappers-multisite-starter`
+- Slug: `codetrappers-multisite-starter`
 - Type: WordPress multisite starter
 - Focus: multisite, starter, infrastructure
 
